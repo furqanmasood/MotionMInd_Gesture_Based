@@ -73,7 +73,7 @@ The model file `hand_landmarker.task` is included. The server accesses the webca
 
 ```powershell
 git clone https://github.com/furqanmasood/MotionMInd_Gesture_Based.git
-cd ".\MotionMInd_Gesture_Based\Frontend v6 firebase"
+cd ".\MotionMInd_Gesture_Based\motionmind-app"
 ```
 
 ### 2. Configure Firebase
@@ -84,13 +84,13 @@ Use your own Firebase project:
 2. In **Authentication > Sign-in method**, enable **Email/Password**.
 3. Register a web app and copy its configuration into the `firebaseConfig` block in `index.html`.
 4. In **Project settings > Service accounts**, generate a private key.
-5. Save it as `firebase-service-account.json` in this application folder, beside `app.py`.
+5. Save it as `firebase-service-account.json` in `motionmind-app`, beside `app.py`.
 
-The service-account file grants administrative access. Never commit or share it; `.gitignore` excludes it. See the [detailed Firebase setup guide](Frontend%20v6%20firebase/FIREBASE_SETUP.md).
+The service-account file grants administrative access. Never commit or share it; `.gitignore` excludes it. See the [detailed Firebase setup guide](motionmind-app/FIREBASE_SETUP.md).
 
 ### 3. Create an environment and install dependencies
 
-Run these commands from `Frontend v6 firebase` in PowerShell:
+Run these commands from `motionmind-app` in PowerShell:
 
 ```powershell
 py -3.10 -m venv .venv
@@ -133,7 +133,7 @@ Actions vary by application mode; the in-app Help screen lists the available con
 .
 ├── README.md
 ├── DEFENSE_GUIDE.md
-└── Frontend v6 firebase/
+└── motionmind-app/
     ├── app.py                    Flask server and API routes
     ├── index.html                Main interface and Firebase web config
     ├── script.js                 Frontend behavior and API calls
