@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as follows."
+title: "MotionMind: Gesture-Based Human-Computer Interaction"
+authors:
+  - family-names: Masood
+    given-names: Muhammad Furqan
+    email: furqanmasoodskps@gmail.com
+version: 1.0.0
+date-released: 2026-12-28
+url: https://github.com/furqanmasood/MotionMInd_Gesture_Based
+abstract: >-
+  An academic prototype exploring webcam-based hand gesture interaction with
+  a whiteboard, mini-games, and presentation controls using OpenCV, MediaPipe,
+  Flask, and Firebase Authentication.
+keywords:
+  - human-computer interaction
+  - gesture recognition
+  - computer vision
+  - hand tracking

@@ -157,6 +157,14 @@ Actions vary by application mode; the in-app Help screen lists the available con
 - The root `.gitignore` also excludes virtual environments, Node dependencies, user uploads, and generated presentation previews.
 - Run the Flask server on the same computer as the webcam for gesture input.
 
+## 👤 Project Attribution
+
+**Project owner, developer, and researcher:** Muhammad Furqan Masood
+
+**Contact:** [furqanmasoodskps@gmail.com](mailto:furqanmasoodskps@gmail.com)
+
+Copyright © 2026 Muhammad Furqan Masood. All rights reserved for the original MotionMind source code and project documentation. Third-party libraries, model assets, and trademarks remain subject to their respective owners and licenses. This notice does not grant a separate license to reuse the original project materials.
+
 ## 📚 Foundations
 
 - [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)
