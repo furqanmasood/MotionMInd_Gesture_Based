@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Frontend%20v6%20firebase/static/images/motionmind-logo.png" alt="MotionMind logo" width="132">
+  <img src="motionmind-app/static/images/motionmind-logo.png" alt="MotionMind logo" width="132">
 </p>
 
 <h1 align="center">MotionMind</h1>
