@@ -48,7 +48,7 @@ const firebaseConfig = {
 ## Step 6: Install Python Dependencies
 
 ```bash
-pip install -r requirmements.txt
+python -m pip install -r requirements.txt
 ```
 
 This will install:
