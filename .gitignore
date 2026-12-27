@@ -1,0 +1,24 @@
+# Python environments and generated files
+**/__pycache__/
+*.py[cod]
+**/.venv/
+**/venv/
+**/ENV/
+**/instance/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+**/firebase-service-account.json
+**/*service-account*.json
+**/*.pem
+**/*.key
+
+# Node dependencies
+**/node_modules/
+
+# User uploads and generated presentation previews
+**/uploads/**
+**/static/presentations/*/
+**/static/presentation_slides/*/
