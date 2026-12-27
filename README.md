@@ -1,6 +1,8 @@
-# MotionMind
+# MotionMInd_Gesture_Based
 
-MotionMind is a local web application for touch-free computer interaction. It uses a webcam, OpenCV, and MediaPipe hand tracking to recognize gestures for a whiteboard, mini-games, and presentation controls. A Flask backend serves the interface and APIs, while Firebase Authentication provides account registration and login.
+Gesture-controlled web app built with Flask, OpenCV, MediaPipe, and Firebase Authentication. Use hand gestures to draw on a whiteboard, play mini-games, and navigate presentations.
+
+The app uses a local webcam and MediaPipe hand tracking. Flask serves the interface and APIs, while Firebase Authentication provides account registration and login.
 
 ## Features
 
